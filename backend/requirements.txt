@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+python-multipart
+numpy
+opencv-python-headless
+pydantic-settings
+python-dotenv
+aiofiles
+insightface
+onnxruntime
+mediapipe
+bleak
+openai-whisper
+resemblyzer
+librosa
+imageio-ffmpeg
